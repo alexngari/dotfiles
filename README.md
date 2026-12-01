@@ -33,4 +33,4 @@ install.sh            installer
 | `grilling` | The interview itself; `grill-me` hands off to it, so both are needed. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/grilling) |
 | `unslop` | Cuts AI tells from writing. | [cursor/plugins `pstack`](https://github.com/cursor/plugins/tree/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/unslop) by Lauren Tan |
 
-The third-party skills are copied unchanged from the linked commits. Each one keeps its upstream MIT `LICENSE` file.
+The third-party skills are copied unchanged from the linked commits. Each one keeps its upstream MIT `LICENSE` file. See [skills/SOURCES.md](skills/SOURCES.md) for full sources and how to update them.
